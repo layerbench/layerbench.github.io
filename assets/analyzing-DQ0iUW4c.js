@@ -116,6 +116,17 @@ is none of them, and is not in what they are a share of either, so a tap between
 not pass for a good trigram nor thin out the bad ones, and a letter on a thumb does not count as a
 bad one. Hand balance, pinky off, home row and inner column count the finger keys alone.
 
+**Total Hand Balance** shows each hand’s share of all simulated presses. It includes thumb letters,
+layer keys and Repeat, plus spaces when **Space** is on. Each combo counts once, split equally
+between the hands if both take part. The summary shows the gap in percentage points as **Total Δ**. On Piano, typing
+\`ev\` takes one letter on each hand and a right thumb tap between them. Hand balance reads 50/50,
+while Total Hand Balance reads 33.3% left and 66.7% right (*heavy*).
+
+The busier hand’s share determines the Total Hand Balance rating. Up to 55% is *even*, above
+55% through 60% is *leans*, and above 60% is *heavy*. Both presets use the same cutoffs across
+languages and Space settings. The [measurements](../research/hand-balance-bands.md#total-hand-balance)
+show how the ratings vary across layouts.
+
 A layout that has no key for letters the text's language needs skips them, and skipping is free, so
 its numbers flatter it. Each card says what share of the text it skips, and which letters, but the
 list stays in one order, by the sort alone: neither a layout that skips them nor its type or category
@@ -171,14 +182,15 @@ or is yours. The name on each card in the Library leads here. Three rules decide
 this order, and the first that fits is the category:
 
 1. **Special**: a layout with an adaptive key, a macro, an alt repeat or a mod morph, on a key or on
-   a combo; or with more than one alpha layer; or on a board of fewer than 34 keys, thumbs included
-   (a row-stagger board's one space bar counts once). A sentence space, which changes with the key
+   a combo, or with more than one alpha layer. A sentence space, which changes with the key
    before it as an adaptive key does, makes a layout Special too. So does a shift key that starts
    caps word, which is a mod morph.
 2. **Thumb Alpha**: a layout that is not Special, but where a thumb key types a letter on an alpha
    layer.
 3. **Standard**: a layout that is neither: no special feature, no letter on a thumb, at most one
-   alpha layer, and a board of 34 keys or more.
+   alpha layer.
+
+Key count plays no part in the category. QWERTY is Standard on both ANSI and ISO.
 
 An *alpha layer* is a layer where a key types a letter from a to z by itself: as a plain key, as the
 tap or the hold of a tap-hold, as a layer-tap's tap, on either side of a morph, in a tap dance, or
