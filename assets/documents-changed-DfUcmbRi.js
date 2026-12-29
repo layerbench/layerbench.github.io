@@ -1,0 +1,1 @@
+import{St as e}from"./params-CmO9Dh9c.js";var t=e(()=>({tick:0,changed:[]}));function n(e){t.setState(t=>({tick:t.tick+1,changed:e}))}export{t as n,n as t};
